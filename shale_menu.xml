@@ -1,0 +1,630 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-12-28 16:00">
+  <shop>
+    <name>Кафе «Шале»</name>
+    <company>Эко-комплекс «Таежный»</company>
+    <url>https://taejka.com/cafe_shale</url>
+    <currencies>
+      <currency id="RUB" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Салаты и закуски</category>
+      <category id="2">Фирменные драники</category>
+      <category id="3">Супы</category>
+      <category id="4">Из печи</category>
+      <category id="5">Гриль</category>
+      <category id="6">Горячие блюда</category>
+      <category id="7">Детям</category>
+      <category id="8">Десерты</category>
+      <category id="9">Weekend menu (сб–вс)</category>
+      <category id="10">Фирменные чаи</category>
+      <category id="11">Горячие напитки</category>
+      <category id="12">Безалкогольные напитки</category>
+    </categories>
+    <offers>
+      <offer id="e44ea7e3f76b6b60" available="true">
+        <name>Печеные перцы</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>440</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Перец с углей, творожный мусс, каперсы и крутоны. 100/30/30 г.</description>
+        <shortDescription>Перец с углей, творожный мусс, каперсы и крутоны. 100/30/30 г.</shortDescription>
+      </offer>
+      <offer id="da829f047679e809" available="true">
+        <name>Семга слабой соли</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>720</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Семга собственного посола. 110/30/30 г.</description>
+        <shortDescription>Семга собственного посола. 110/30/30 г.</shortDescription>
+      </offer>
+      <offer id="889f0c3f17a05de5" available="true">
+        <name>Теплый салат с печеными овощами</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>380</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>170 г.</description>
+        <shortDescription>170 г.</shortDescription>
+      </offer>
+      <offer id="6934db6a49c932bd" available="true">
+        <name>Мимоза с горбушей собственного копчения</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>440</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>170 г.</description>
+        <shortDescription>170 г.</shortDescription>
+      </offer>
+      <offer id="18aac5609ff6c798" available="true">
+        <name>Салат Греческий</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>460</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>190 г.</description>
+        <shortDescription>190 г.</shortDescription>
+      </offer>
+      <offer id="706d397d4305b43d" available="true">
+        <name>Салат с говядиной, томатами, тыквой и муссовой заправкой</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>520</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Говядина, тыква, томаты и пикантная заправка. 190 г.</description>
+        <shortDescription>Говядина, тыква, томаты и пикантная заправка. 190 г.</shortDescription>
+      </offer>
+      <offer id="ece73b1dcb8ad2c9" available="true">
+        <name>Салат «Шале»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>520</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>Говядина су-вид, маринованная морковь, огурец, салат, грибы и грецкие орехи. 190 г.</description>
+        <shortDescription>Говядина су-вид, маринованная морковь, огурец, салат, грибы и грецкие орехи. 190 г.</shortDescription>
+      </offer>
+      <offer id="9801ce4070c2742c" available="true">
+        <name>Цезарь с мясом цыпленка</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>520</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <description>170 г.</description>
+        <shortDescription>170 г.</shortDescription>
+      </offer>
+      <offer id="0cec54ae92577d55" available="true">
+        <name>Драники со сметаной</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>380</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>150/20 г. Доступно: Пн–пт.</description>
+        <shortDescription>150/20 г. Доступно: Пн–пт.</shortDescription>
+      </offer>
+      <offer id="5a34d8b5243ffea3" available="true">
+        <name>Драники с грибами в сливочном соусе</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>440</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>150/50 г. Доступно: Пн–пт.</description>
+        <shortDescription>150/50 г. Доступно: Пн–пт.</shortDescription>
+      </offer>
+      <offer id="8b3a4da5bb1d0972" available="true">
+        <name>Драники с семгой и творожным сыром</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>540</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <description>150/30/30 г. Доступно: Пн–пт.</description>
+        <shortDescription>150/30/30 г. Доступно: Пн–пт.</shortDescription>
+      </offer>
+      <offer id="e162b75fc7c323a4" available="true">
+        <name>Куриный суп с домашней лапшой</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>460</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>300 мл.</description>
+        <shortDescription>300 мл.</shortDescription>
+      </offer>
+      <offer id="a0d07a5668a459ff" available="true">
+        <name>Борщ с говядиной</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>510</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>300 мл.</description>
+        <shortDescription>300 мл.</shortDescription>
+      </offer>
+      <offer id="9c632e8b57cae8c5" available="true">
+        <name>Уха «по-фински»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>510</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>300 мл.</description>
+        <shortDescription>300 мл.</shortDescription>
+      </offer>
+      <offer id="680326b71cee4299" available="true">
+        <name>Крем-суп из тыквы</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>440</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <description>300 мл.</description>
+        <shortDescription>300 мл.</shortDescription>
+      </offer>
+      <offer id="1d471cb7f20efbf8" available="true">
+        <name>Хачапури по-аджарски</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>580</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <description>300 г. Доступно: Пн–пт.</description>
+        <shortDescription>300 г. Доступно: Пн–пт.</shortDescription>
+      </offer>
+      <offer id="55ddcb8bc71b19e5" available="true">
+        <name>Хачапури по-мегрельски</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>680</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <description>500 г. Доступно: Пн–пт.</description>
+        <shortDescription>500 г. Доступно: Пн–пт.</shortDescription>
+      </offer>
+      <offer id="79eff9d6ce7f8cea" available="true">
+        <name>Хлеб ремесленный</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>80</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <description>150 г. Доступно: Пн–пт.</description>
+        <shortDescription>150 г. Доступно: Пн–пт.</shortDescription>
+      </offer>
+      <offer id="73e25482e86ff62e" available="true">
+        <name>Фирменный шашлык «Таежный»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>560</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <description>Свиная шея на живом огне, маринованный лук и лепешка. 170/100/30 г.</description>
+        <shortDescription>Свиная шея на живом огне, маринованный лук и лепешка. 170/100/30 г.</shortDescription>
+      </offer>
+      <offer id="80663ae0dd84be38" available="true">
+        <name>Шашлык из курицы</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>540</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <description>Куриная грудка с коул-слоу и йогуртовым соусом. 170/70/40 г.</description>
+        <shortDescription>Куриная грудка с коул-слоу и йогуртовым соусом. 170/70/40 г.</shortDescription>
+      </offer>
+      <offer id="0848319da0a1fcae" available="true">
+        <name>Шашлык из говядины</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>720</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <description>Говяжья вырезка, соус порт и лепешка. 160/100/30 г.</description>
+        <shortDescription>Говяжья вырезка, соус порт и лепешка. 160/100/30 г.</shortDescription>
+      </offer>
+      <offer id="087bd1bf98057591" available="true">
+        <name>Плескавица</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>840</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <description>Рубленая мраморная говядина с картофелем по-деревенски, халапеньо, патиссонами и соусом бурбон. 200/150/50 г.</description>
+        <shortDescription>Рубленая мраморная говядина с картофелем по-деревенски, халапеньо, патиссонами и соусом бурбон. 200/150/50 г.</shortDescription>
+      </offer>
+      <offer id="6c4f3a9f51e3cef6" available="true">
+        <name>Стейк из лосося со сливочно-икорным соусом</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>980</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <description>Лосось на живом огне, спаржа и сливочный соус с икрой тобико. 120/150/100 г.</description>
+        <shortDescription>Лосось на живом огне, спаржа и сливочный соус с икрой тобико. 120/150/100 г.</shortDescription>
+      </offer>
+      <offer id="9c570083069c090b" available="true">
+        <name>Обед лесника</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>580</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <description>Свиная шея в сливочно-грибном соусе с картофелем, зеленью и маслом. 300 г.</description>
+        <shortDescription>Свиная шея в сливочно-грибном соусе с картофелем, зеленью и маслом. 300 г.</shortDescription>
+      </offer>
+      <offer id="510be8458cdcaa54" available="true">
+        <name>Говяжьи щечки с картофельным кремом</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>780</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <description>Томленая говядина, картофельный крем, карамелизированная груша и соус бурбон. 200/100/50/100 г.</description>
+        <shortDescription>Томленая говядина, картофельный крем, карамелизированная груша и соус бурбон. 200/100/50/100 г.</shortDescription>
+      </offer>
+      <offer id="ac034d30dd3df4b7" available="true">
+        <name>Пельмени «Таежные»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>480</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <description>Со сметаной, маслом или бульоном на выбор. 200 г.</description>
+        <shortDescription>Со сметаной, маслом или бульоном на выбор. 200 г.</shortDescription>
+      </offer>
+      <offer id="2f04bc9b86a32301" available="true">
+        <name>Треска с цветной капустой</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>620</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <description>Филе трески с цветной капустой и сливками. 300 г.</description>
+        <shortDescription>Филе трески с цветной капустой и сливками. 300 г.</shortDescription>
+      </offer>
+      <offer id="1d25caf11a9c9306" available="true">
+        <name>Карбонара</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>520</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <description>300 г.</description>
+        <shortDescription>300 г.</shortDescription>
+      </offer>
+      <offer id="2f3b87276738c517" available="true">
+        <name>Картофель фри</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>260</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <description>150/30 г.</description>
+        <shortDescription>150/30 г.</shortDescription>
+      </offer>
+      <offer id="998d063b6b1c101f" available="true">
+        <name>Сет Фри</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>680</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <description>Закуски из креветок и кальмаров, картофель фри и соус свит чили. 100/100/100/50 г.</description>
+        <shortDescription>Закуски из креветок и кальмаров, картофель фри и соус свит чили. 100/100/100/50 г.</shortDescription>
+      </offer>
+      <offer id="553d35e19973a99f" available="true">
+        <name>Суп куриный</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>260</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <description>150 мл.</description>
+        <shortDescription>150 мл.</shortDescription>
+      </offer>
+      <offer id="171167c2307c2f3f" available="true">
+        <name>Стрипсы куриные</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>320</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <description>120/30 г.</description>
+        <shortDescription>120/30 г.</shortDescription>
+      </offer>
+      <offer id="4727b98bc381d047" available="true">
+        <name>Пельмешки со сметаной</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>260</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <description>100 г.</description>
+        <shortDescription>100 г.</shortDescription>
+      </offer>
+      <offer id="fc2dfb45e8720753" available="true">
+        <name>Белый горячий шоколад</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>280</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <description>200 мл.</description>
+        <shortDescription>200 мл.</shortDescription>
+      </offer>
+      <offer id="d6c1e68db50a4ecc" available="true">
+        <name>Морс брусничный/облепиховый, 150 мл</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>80</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <description>150 мл.</description>
+        <shortDescription>150 мл.</shortDescription>
+      </offer>
+      <offer id="30a4e1c31d2b7e12" available="true">
+        <name>Трюфель</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>120</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <description>40 г.</description>
+        <shortDescription>40 г.</shortDescription>
+      </offer>
+      <offer id="9212a68d2e2e925e" available="true">
+        <name>Медовик</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>340</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <description>120 г.</description>
+        <shortDescription>120 г.</shortDescription>
+      </offer>
+      <offer id="19fce57b5492e809" available="true">
+        <name>Чизкейк</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>380</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <description>120 г.</description>
+        <shortDescription>120 г.</shortDescription>
+      </offer>
+      <offer id="42d14521abda4fff" available="true">
+        <name>Карамелизированная тыква с лепестками миндаля</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>320</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <description>200 г.</description>
+        <shortDescription>200 г.</shortDescription>
+      </offer>
+      <offer id="0c90f4458c3ce942" available="true">
+        <name>Сырники</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>380</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <description>Творожные сырники с вишневым конфитюром и сметаной. 120/40/20 г.</description>
+        <shortDescription>Творожные сырники с вишневым конфитюром и сметаной. 120/40/20 г.</shortDescription>
+      </offer>
+      <offer id="3b07b3456ae8be2d" available="true">
+        <name>Мороженое с шоколадной крошкой</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>320</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <description>150 г.</description>
+        <shortDescription>150 г.</shortDescription>
+      </offer>
+      <offer id="62ef4bddc8cebcea" available="true">
+        <name>Рамен</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>540</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <description>300 мл. Доступно: Сб–вс.</description>
+        <shortDescription>300 мл. Доступно: Сб–вс.</shortDescription>
+      </offer>
+      <offer id="8b0ccda241d7824d" available="true">
+        <name>Свинина по-сычуаньски с гречневым удоном</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>560</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <description>350 г. Доступно: Сб–вс.</description>
+        <shortDescription>350 г. Доступно: Сб–вс.</shortDescription>
+      </offer>
+      <offer id="e35ddd9dd5ef163e" available="true">
+        <name>Бургер</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>740</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <description>Бургер с бифштексом из мраморной говядины. Халапеньо по желанию (+20 ₽). 400/100 г. Доступно: Сб–вс.</description>
+        <shortDescription>Бургер с бифштексом из мраморной говядины. Халапеньо по желанию (+20 ₽). 400/100 г. Доступно: Сб–вс.</shortDescription>
+      </offer>
+      <offer id="d8f21a6d0eb6f5d7" available="true">
+        <name>Вупи пай</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>280</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <description>80 г. Доступно: Сб–вс.</description>
+        <shortDescription>80 г. Доступно: Сб–вс.</shortDescription>
+      </offer>
+      <offer id="e2bc65ef64b748b5" available="true">
+        <name>Иван-чай</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>280</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <description>Ферментированный копорский чай. 700 мл.</description>
+        <shortDescription>Ферментированный копорский чай. 700 мл.</shortDescription>
+      </offer>
+      <offer id="77fb4a59a786d141" available="true">
+        <name>Чай «Байкальский»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>280</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <description>С добавлением саган-дайля. 700 мл.</description>
+        <shortDescription>С добавлением саган-дайля. 700 мл.</shortDescription>
+      </offer>
+      <offer id="89cb49bb755e92a1" available="true">
+        <name>Чай зимний</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>280</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <description>700 мл.</description>
+        <shortDescription>700 мл.</shortDescription>
+      </offer>
+      <offer id="556c8eb4bc0e282e" available="true">
+        <name>Травяной чай</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>280</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <description>С медом или домашним вареньем на выбор. 700 мл.</description>
+        <shortDescription>С медом или домашним вареньем на выбор. 700 мл.</shortDescription>
+      </offer>
+      <offer id="dab19a3a0100624c" available="true">
+        <name>Чай «Брусника-Клубника»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <description>800 мл.</description>
+        <shortDescription>800 мл.</shortDescription>
+      </offer>
+      <offer id="059d43c4920ed4d6" available="true">
+        <name>Чай «Облепиха-Апельсин»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <description>800 мл.</description>
+        <shortDescription>800 мл.</shortDescription>
+      </offer>
+      <offer id="76ad2d918c6aeb07" available="true">
+        <name>Отвар шиповника</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>260</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <description>400 мл.</description>
+        <shortDescription>400 мл.</shortDescription>
+      </offer>
+      <offer id="bc7c3d33559f4e60" available="true">
+        <name>Чай Альтхаус в ассортименте</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>280</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <description>700 мл.</description>
+        <shortDescription>700 мл.</shortDescription>
+      </offer>
+      <offer id="e581180242126b80" available="true">
+        <name>Кофе «Эспрессо»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>160</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+        <description>50 мл.</description>
+        <shortDescription>50 мл.</shortDescription>
+      </offer>
+      <offer id="d61bd81aed0f57f6" available="true">
+        <name>Кофе «Американо»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>160</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+        <description>200 мл.</description>
+        <shortDescription>200 мл.</shortDescription>
+      </offer>
+      <offer id="60980d2136fe0e61" available="true">
+        <name>Кофе «Капучино»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>190</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+        <description>200 мл.</description>
+        <shortDescription>200 мл.</shortDescription>
+      </offer>
+      <offer id="53a197fcba749e0d" available="true">
+        <name>Кофе «Латте»</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>210</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+        <description>200 мл.</description>
+        <shortDescription>200 мл.</shortDescription>
+      </offer>
+      <offer id="25204fec8c70cfcf" available="true">
+        <name>Горячий шоколад</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>340</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+        <description>200 мл.</description>
+        <shortDescription>200 мл.</shortDescription>
+      </offer>
+      <offer id="b8b1ae3fe8f7b929" available="true">
+        <name>Сок в ассортименте</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <description>200 мл.</description>
+        <shortDescription>200 мл.</shortDescription>
+      </offer>
+      <offer id="e8e87a5af744eaf8" available="true">
+        <name>Морс брусничный/облепиховый, 200 мл</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>120</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <description>200 мл.</description>
+        <shortDescription>200 мл.</shortDescription>
+      </offer>
+      <offer id="a53368c08f264d28" available="true">
+        <name>Bon Aqua газ/негаз</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>120</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <description>500 мл.</description>
+        <shortDescription>500 мл.</shortDescription>
+      </offer>
+      <offer id="cf5f76a162bf26c3" available="true">
+        <name>Кола / Апельсин / Лимон, 330 мл</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>140</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <description>330 мл.</description>
+        <shortDescription>330 мл.</shortDescription>
+      </offer>
+      <offer id="714db60efe93c5fd" available="true">
+        <name>Кола / Апельсин / Лимон, 500 мл</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>160</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <description>500 мл.</description>
+        <shortDescription>500 мл.</shortDescription>
+      </offer>
+      <offer id="44d1c1d425777dba" available="true">
+        <name>Rich Кола</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>160</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <description>330 мл.</description>
+        <shortDescription>330 мл.</shortDescription>
+      </offer>
+      <offer id="aef2d3a6aca88d40" available="true">
+        <name>Чай Fuzetea</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>160</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <description>500 мл.</description>
+        <shortDescription>500 мл.</shortDescription>
+      </offer>
+      <offer id="23fe344b69793ef7" available="true">
+        <name>Энергетик</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>180</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <description>250 мл.</description>
+        <shortDescription>250 мл.</shortDescription>
+      </offer>
+      <offer id="9eb80313647c3bb8" available="true">
+        <name>Пиво безалкогольное</name>
+        <vendor>Кафе «Шале»</vendor>
+        <price>160</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <description>450 мл.</description>
+        <shortDescription>450 мл.</shortDescription>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
